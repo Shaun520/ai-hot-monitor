@@ -4,9 +4,9 @@
 
 ## 演示
 
-[![HotPulse 演示视频](docs/assets/demo/hotpulse-demo-poster.jpg)](docs/assets/demo/hotpulse-demo.mp4)
+https://github.com/user-attachments/assets/d321f46c-7a6d-428b-8bf3-e614de945310
 
-点击封面即可播放完整演示（[hotpulse-demo.mp4](docs/assets/demo/hotpulse-demo.mp4)，约 80 秒）：添加监控关键词 → 多源聚合抓取 → AI 判定与摘要 → 实时热点流筛选排序。
+添加监控关键词 → 多源聚合抓取 → AI 判定与摘要 → 实时热点流筛选排序，完整演示约 80 秒。
 
 ## 项目介绍
 
