@@ -2,6 +2,12 @@
 
 基于 AI 的全网热点监控工具：配置关键词后，系统自动从多个信息源聚合抓取内容，利用 AI 进行真假识别、相关性分析与智能摘要，并通过 WebSocket 实时推送和邮件通知。
 
+## 演示
+
+[![HotPulse 演示视频](docs/assets/demo/hotpulse-demo-poster.jpg)](docs/assets/demo/hotpulse-demo.mp4)
+
+点击封面即可播放完整演示（[hotpulse-demo.mp4](docs/assets/demo/hotpulse-demo.mp4)，约 80 秒）：添加监控关键词 → 多源聚合抓取 → AI 判定与摘要 → 实时热点流筛选排序。
+
 ## 项目介绍
 
 ### 主要功能
